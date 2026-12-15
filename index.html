@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Hi Mie 💕</title>
+  <meta name="description" content="Một món quà nhỏ dành riêng cho Mie" />
+  <meta name="theme-color" content="#f4c7b8" />
+  <meta property="og:title" content="Hi Mie 💕 Có thư cho em nè" />
+  <meta property="og:description" content="Trả lời vài câu hỏi nhỏ cho anh nhé ✨" />
+  <meta property="og:image" content="/assets/email/welcome_banner.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="/assets/scenes/welcome.webp" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <!-- Ghibli-style world: painted scenes + depth particles -->
+  <div id="world" aria-hidden="true">
+    <div id="scenes"></div>
+    <div class="vignette"></div>
+    <canvas id="fx-back"></canvas>
+  </div>
+
+  <main class="stage">
+    <div class="card-tilt" id="cardTilt">
+      <section class="card" id="card" aria-live="polite"></section>
+    </div>
+  </main>
+
+  <canvas id="fx-front" aria-hidden="true"></canvas>
+
+  <button id="musicToggle" class="music-toggle" aria-label="Bật/tắt nhạc" title="Bật/tắt nhạc">
+    <span class="note">♪</span>
+  </button>
+
+  <div id="loader" class="loader">
+    <div class="loader-heart">💌</div>
+    <div class="loader-text">Đang mở thư…</div>
+  </div>
+
+  <script src="/music.js"></script>
+  <script src="/fx.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

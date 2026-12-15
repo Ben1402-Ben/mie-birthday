@@ -1,0 +1,13 @@
+{
+  "name": "mie-birthday",
+  "version": "1.0.0",
+  "description": "Birthday quiz & invitation for Mie",
+  "scripts": {
+    "dev": "DRY_RUN=1 node scripts/dev-server.js"
+  },
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "nodemailer": "^10.6.7"
+  }
+}
